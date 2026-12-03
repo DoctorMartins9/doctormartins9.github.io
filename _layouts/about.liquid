@@ -59,7 +59,6 @@ layout: default
   </header>
 
   <article class="about-main">
-
     <!-- News -->
     {% if page.announcements and page.announcements.enabled %}
       <section class="about-section">
@@ -70,19 +69,6 @@ layout: default
           <p>Recent updates, milestones, and research activity.</p>
         </div>
         {% include news.liquid limit=true %}
-      </section>
-    {% endif %}
-
-    <!-- Latest posts -->
-    {% if page.latest_posts and page.latest_posts.enabled %}
-      <section class="about-section">
-        <div class="about-section__header">
-          <h2>
-            <a href="{{ '/blog/' | relative_url }}" style="color: inherit">Latest Posts</a>
-          </h2>
-          <p>Writing, notes, and ongoing ideas.</p>
-        </div>
-        {% include latest_posts.liquid %}
       </section>
     {% endif %}
 

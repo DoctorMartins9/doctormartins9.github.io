@@ -6,6 +6,10 @@
 # - title: optional; used for link-style news items
 # - url: optional; internal (/path) or external (https://...)
 
+- date: 2026-09-24 09:00:00+02:00
+  inline: true
+  content: 'Published our paper about "Upper-Limb Pose Estimation from Sparse Body-Worn Visual-Inertial Sensors"'
+  url: https://doi.org/10.1109/LSP.2026.3733600
 
 - date: 2026-02-20 09:00:00+02:00
   inline: true
