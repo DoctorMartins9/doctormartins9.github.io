@@ -23,6 +23,13 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/projects/";
           },
+        },{id: "nav-student-projects",
+          title: "Student Projects",
+          description: "Research and applied projects available for students.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/proposals/";
+          },
         },{id: "nav-cv",
           title: "CV",
           description: "Research experience, education, teaching activities, selected talks, project funding, and selected publications.",
