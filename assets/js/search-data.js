@@ -18,7 +18,7 @@ ninja.data = [{
           },
         },{id: "nav-projects",
           title: "Projects",
-          description: "Four research tracks aligned with the papers archive.",
+          description: "Human motion estimation, markerless gait analysis, robot safety, and embedded perception.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/projects/";
