@@ -1,21 +1,13 @@
 <header>
   <!-- Nav Bar -->
-  <nav id="navbar" class="navbar navbar-light navbar-expand-sm {% if site.navbar_fixed %}fixed-top{% else %}sticky-top{% endif %}" role="navigation">
+  <nav id="navbar" class="navbar navbar-light navbar-expand-md {% if site.navbar_fixed %}fixed-top{% else %}sticky-top{% endif %}" role="navigation">
     <div class="container">
       <div class="navbar-shell">
-        <a class="navbar-brand title font-weight-lighter" href="{{ '/' | relative_url }}">
+        <a class="navbar-brand title" href="{{ '/' | relative_url }}">
           {% if site.title == 'blank' %}
-            {% if site.first_name %}
-              <span class="font-weight-bold">
-                {{- site.first_name -}}
-              </span>
-            {% endif %}
-            {% if site.middle_name %}
-              {{- site.middle_name -}}
-            {% endif %}
-            {% if site.last_name %}
-              {{- site.last_name -}}
-            {% endif %}
+            {{ site.first_name }}
+            {{ site.middle_name }}
+            {{ site.last_name }}
           {% else %}
             {{- site.title -}}
           {% endif %}
@@ -36,7 +28,7 @@
           <span class="icon-bar bottom-bar"></span>
         </button>
 
-        <div class="collapse navbar-collapse text-right" id="navbarNav">
+        <div class="collapse navbar-collapse" id="navbarNav">
           <ul class="navbar-nav ml-auto flex-nowrap">
             {% for page in site.pages %}
               {% if page.permalink == '/' %} {% assign about_title = page.title %} {% endif %}

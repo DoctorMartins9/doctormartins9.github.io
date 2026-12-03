@@ -17,7 +17,7 @@
         {% endif %}
         {% for item in news limit: news_limit %}
           <tr>
-            <th scope="row" style="width: 20%">{{ item.date | date: '%b %d, %Y' }}</th>
+            <th scope="row">{{ item.date | date: '%b %d, %Y' }}</th>
             <td>
               {% if item.inline == false and item.title and item.url %}
                 {% assign item_url = item.url | to_s %}

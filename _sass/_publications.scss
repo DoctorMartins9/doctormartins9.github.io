@@ -4,6 +4,24 @@
 
 @use "variables" as v;
 
+.bibsearch-form-input {
+  width: min(100%, 22rem);
+  padding: 0.6rem 0.75rem;
+  border: 1px solid var(--global-divider-color);
+  border-radius: 0.2rem;
+  background-color: var(--global-card-bg-color);
+  color: var(--global-text-color);
+
+  &::placeholder {
+    color: var(--global-text-color-light);
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--global-theme-color);
+    outline-offset: 2px;
+  }
+}
+
 .publications {
   margin-top: 0.5rem;
 
@@ -24,11 +42,11 @@
   }
 
   h2.bibliography {
-    color: var(--global-divider-color);
-    border-top: 1px solid var(--global-divider-color);
-    padding-top: 1rem;
+    color: var(--global-text-color-light);
+    border-bottom: 1px solid var(--global-divider-color);
+    padding-bottom: 0.65rem;
     margin-top: 2rem;
-    text-align: right;
+    margin-bottom: 0;
   }
 
   ol.bibliography {
@@ -36,34 +54,44 @@
     padding: 0;
     margin-top: 0;
 
-    li {
-      margin-bottom: 1rem;
-      padding: 1.2rem;
-      border: 1px solid var(--global-divider-color);
-      border-radius: 1.35rem;
-      background: var(--global-card-bg-color);
-      box-shadow: 0 18px 38px var(--global-shadow-color);
+    > li {
+      padding: 1.15rem 0;
+      border-bottom: 1px solid var(--global-divider-color);
+
+      &:last-child {
+        border-bottom: 0;
+      }
 
       .preview {
         display: inline-block;
-        border-radius: 1rem;
+        border-radius: 0.2rem;
+        max-width: 100%;
       }
 
       .abbr {
         margin-bottom: 0.5rem;
 
+        @media (min-width: 576px) {
+          &:not(:has(.preview)) {
+            flex: 0 0 6rem;
+            max-width: 6rem;
+          }
+        }
+
         abbr {
           display: inline-block;
-          background-color: var(--global-theme-color);
           margin-bottom: 0.5rem;
-          color: var(--global-card-bg-color) !important;
+          font-size: 0.75rem;
+          border: 1px solid var(--global-divider-color);
+          color: var(--global-text-color-light);
+          box-shadow: none;
 
           a {
-            color: white;
+            color: inherit;
+          }
 
-            &:hover {
-              text-decoration: none;
-            }
+          a:hover {
+            color: var(--global-theme-color);
           }
         }
 
@@ -120,13 +148,10 @@
 
         a.btn {
           color: var(--global-text-color);
-          border: 1px solid var(--global-text-color);
-          border-radius: 999px;
-          padding-left: 0.95rem;
-          padding-right: 0.95rem;
-          padding-top: 0.32rem;
-          padding-bottom: 0.32rem;
-          margin-left: 0;
+          border: 1px solid var(--global-divider-color);
+          border-radius: 0.2rem;
+          padding: 0.3rem 0.65rem;
+          margin: 0;
           font-weight: 600;
 
           &:hover {

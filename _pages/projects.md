@@ -2,15 +2,12 @@
 layout: page
 title: Projects
 permalink: /projects/
-description: Four research tracks aligned with the papers archive.
+description: Human motion estimation, markerless gait analysis, robot safety, and embedded perception.
 nav: true
 nav_order: 3
 display_categories: [work]
 horizontal: false
 ---
-
-<!-- pages/projects.md -->
-These four project pages reflect the current structure of `papers/`: each card corresponds to one folder and summarizes the publications collected in that research track.
 
 <div class="projects">
 {% if site.enable_project_categories and page.display_categories %}
@@ -31,7 +28,7 @@ These four project pages reflect the current structure of `papers/`: each card c
     </div>
   </div>
   {% else %}
-  <div class="row row-cols-1 row-cols-md-3">
+  <div class="row row-cols-1 row-cols-md-2">
     {% for project in sorted_projects %}
       {% include projects.liquid %}
     {% endfor %}
@@ -57,7 +54,7 @@ These four project pages reflect the current structure of `papers/`: each card c
     </div>
   </div>
   {% else %}
-  <div class="row row-cols-1 row-cols-md-3">
+  <div class="row row-cols-1 row-cols-md-2">
     {% for project in sorted_projects %}
       {% include projects.liquid %}
     {% endfor %}
