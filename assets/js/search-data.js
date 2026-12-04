@@ -30,13 +30,6 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/proposals/";
           },
-        },{id: "nav-cv",
-          title: "CV",
-          description: "Research experience, education, teaching activities, selected talks, project funding, and selected publications.",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/cv/";
-          },
         },{id: "nav-teaching",
           title: "Teaching",
           description: "Teaching, mentoring, and course support activities at the University of Verona.",
@@ -69,6 +62,11 @@ ninja.data = [{
           description: "Adjunct teaching activity for the BSc in Computer Engineering for Robotics and Intelligent Systems.",
           section: "Teachings",handler: () => {
               window.location.href = "/teachings/data-science-fundamentals.html";
+            },},{id: "teachings-digital-human-modeling-under-real-world-constraints",
+          title: 'Digital Human Modeling Under Real-World Constraints',
+          description: "PhD course (2.5 ECTS) for the PhD programme in Intelligent Systems Engineering.",
+          section: "Teachings",handler: () => {
+              window.location.href = "/teachings/digital-human-modeling.html";
             },},{id: "teachings-teaching-assistant-activities",
           title: 'Teaching Assistant Activities',
           description: "Teaching support across programming and computer engineering courses.",
