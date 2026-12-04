@@ -3,10 +3,10 @@ layout: course
 title: Programming for Cyber-Physical Systems
 description: Adjunct teaching activity for the BSc in Computer Engineering for Robotics and Intelligent Systems.
 instructor: Enrico Martini
-year: 2025
+year: 2026
 term: Adjunct professor
 location: University of Verona, Verona, Italy
-time: Academic years 2024/2025 and 2025/2026
+time: Academic years 2024/2025, 2025/2026, and 2026/2027
 course_id: programming-for-cyber-physical-systems
 ---
 

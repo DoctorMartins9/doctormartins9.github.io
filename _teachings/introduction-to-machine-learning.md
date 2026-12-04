@@ -6,7 +6,7 @@ instructor: Enrico Martini
 year: 2024
 term: Teaching assistant
 location: University of Verona, Verona, Italy
-time: Academic years 2021/2022 to 2023/2024
+time: Academic years 2021/2022, 2022/2023, and 2023/2024
 course_id: teaching-assistant-activities
 ---
 

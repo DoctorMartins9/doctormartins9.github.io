@@ -7,7 +7,7 @@ nav: true
 nav_order: 6
 ---
 
-This page collects formal teaching roles and course-support activities aligned with the academic CV.
+This page collects formal teaching roles and course-support activities.
 
 The focus is on course delivery, teaching assistance, and lab-based programming support in computer science and cyber-physical systems.
 
