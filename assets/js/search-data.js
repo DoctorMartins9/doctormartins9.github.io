@@ -16,15 +16,8 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/publications/";
           },
-        },{id: "nav-projects",
-          title: "Projects",
-          description: "Human motion estimation, markerless gait analysis, robot safety, and embedded perception.",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/projects/";
-          },
-        },{id: "nav-student-projects",
-          title: "Student Projects",
+        },{id: "nav-projects-and-proposals",
+          title: "Projects and Proposals",
           description: "Research and applied projects available for students.",
           section: "Navigation",
           handler: () => {
