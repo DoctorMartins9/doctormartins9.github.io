@@ -61,6 +61,7 @@ When modifying `_config.yml`, these **must be updated together**:
 
 ## Development Workflow
 
+- **Publish changes:** After verifying requested changes, commit them and push to `origin/main` unless the user asks otherwise.
 - **Git & Commits:** For commit message format and Git practices, see [.github/GIT_WORKFLOW.md](.github/GIT_WORKFLOW.md).
 - **Code-Specific Instructions:** Consult the relevant instruction file for your code type.
 
