@@ -1,0 +1,73 @@
+# Project proposals shown on /proposals/.
+# Each section has items with: title, icon (Font Awesome solid name), tags, summary (card teaser)
+# and details (shown when the card is expanded).
+
+sections:
+  - id: research
+    title: Research projects
+    description: Methods for estimating human motion and dynamics from different sensing modalities.
+    icon: flask
+    items:
+      - title: Egocentric human pose estimation with smart glasses
+        icon: glasses
+        tags: [Egocentric vision, Sensor fusion, Biomechanics]
+        summary: Reconstruct the motion of the person wearing the glasses using all the available sensors, on prototypes not yet on the market.
+        details: The project is a collaboration with an industrial partner that has provided its new smart-glasses prototypes. You will learn to combine images, motion data, and biomechanical constraints to estimate the body pose, even when the body is not fully visible. You will develop and evaluate an algorithm suitable for robotic, industrial, or healthcare applications.
+
+      - title: Human motion dynamics
+        icon: person-running
+        tags: [Deep learning, Optimization, OpenSim]
+        summary: Estimate joint forces and moments from a person's motion, with the right mix of deep learning and mathematical optimization.
+        details: You will learn to use biomechanical models and tools such as OpenSim, to process motion data, and to compare the estimates with real measurements. You will be able to develop AI models that learn not only how a person moves, but also which forces drive that motion. You will learn some modern deep learning methods and compare different training strategies. Finally, you will assess the reliability of the technology and identify the situations where it can be used, for example when deploying your new algorithms on exoskeletons or transferring them to humanoid robots.
+
+      - title: Human pose estimation from Wi-Fi
+        icon: wifi
+        tags: [Signal processing, Deep learning, ESP32]
+        summary: Reconstruct a person's pose and motion from Wi-Fi signals, without cameras.
+        details: You will learn to process radio signals (CSI) and to train AI models that estimate the body pose, starting from methods in the literature and public datasets such as MM-Fi. Using low-cost ESP32 boards and open-source tools, you will also collect data in the lab to test how well these models work on inexpensive hardware. You will evaluate accuracy and robustness, together with the advantages of Wi-Fi when visibility is poor, there are obstacles, or more privacy is needed.
+
+      - title: Human pose estimation from wearable inertial sensors (IMUs)
+        icon: wave-square
+        tags: [Wearable sensors, Optimization, Deep learning]
+        summary: Reconstruct a person's pose and motion using small inertial sensors attached to the body, without cameras.
+        details: You will learn to process accelerometer and gyroscope data and compare the main methods in the literature, from optimization-based to deep learning models, on public datasets and on lab recordings. You will evaluate accuracy, robustness, and computational cost as the number of sensors and their placement on the body change, to find the best trade-off between precision and ease of use. Finally, you will identify the configurations best suited to real-world applications, such as worker monitoring, rehabilitation, or the control of exoskeletons and robots.
+
+  - id: construction-safety
+    title: Start-up projects · Construction site safety
+    description: Applied projects on hazard detection around construction machinery.
+    icon: helmet-safety
+    items:
+      - title: Hazard detection with onboard sensors
+        icon: triangle-exclamation
+        tags: [Sensor fusion, LiDAR, Real time]
+        summary: Combine the sensors installed on construction machinery to recognize people, obstacles, and hazardous areas around the vehicle.
+        details: You will use sensors such as the GPS at the tip of a crane, front and rear cameras, LiDAR, and motion sensors. You will learn to combine this information to reconstruct what is happening around the vehicle. You will develop a prototype that detects risky situations and warns the operator in real time.
+
+      - title: Robust AI for hazard detection in construction site conditions with NVIDIA Isaac Sim
+        icon: cube
+        tags: [Simulation, Synthetic data, NVIDIA Isaac Sim]
+        summary: Build a virtual construction site to generate annotated synthetic data and stress-test an existing collision prediction system.
+        details: You will build a virtual construction site in NVIDIA Isaac Sim, with moving workers and machinery, and set up cameras and sensors. You will reproduce critical conditions such as dust, poor lighting, bad weather, and obstacles, as well as near-miss situations that are hard to observe in reality. You will generate pre-annotated synthetic datasets and use them to stress-test the existing collision prediction system. Finally, you will compare the simulation with real data to make the system more reliable on site.
+
+  - id: digital-construction
+    title: Start-up projects · Digital construction
+    description: Applied projects that bring LLMs and automation into construction project management.
+    icon: building
+    items:
+      - title: Automatic generation of the work breakdown structure of a construction project
+        icon: sitemap
+        tags: [LLMs, Document analysis, WBS]
+        summary: Extract from project documents the tree structure of parts, elements, and work items (WBS) on which schedules, costs, and progress are based.
+        details: Before a construction site opens, a technician reads the entire project (drawings, 3D model, reports, bill of works with the related costs) and manually breaks it down into parts, elements, and work items. The result is a tree structure called the WBS (work breakdown structure). You will learn to extract this information automatically from the documents, first with simple rules and keywords, then with LLMs. You will develop a prototype that proposes the WBS and flags missing or duplicate parts, leaving the final review to the technician. Finally, you will compare the result with the one produced manually by an expert.
+
+      - title: Automatic linking of work activities and costs
+        icon: link
+        tags: [LLMs, Text matching, Excel]
+        summary: Link the cost items of the bill of quantities to the activities of the schedule, today done manually in Excel.
+        details: On a construction site, the schedule lists the activities to be carried out and the bill of quantities lists the cost items. To know how much each activity is worth, and therefore how much can be invoiced as the work progresses, the cost items are linked to the activities manually. You will learn to turn this procedure into rules and compare different linking techniques, such as explicit rules, matching of descriptions, and language models like ChatGPT. You will develop a prototype that proposes the links, checks that the totals add up, and flags errors such as unassigned costs or activities without a cost. Finally, you will evaluate the proposals by comparing them with the work of an expert.
+
+      - title: From building regulations to the 3D model
+        icon: file-contract
+        tags: [LLMs, Reliable extraction, Revit]
+        summary: Read building codes, extract the values to comply with, and generate a first 3D model in Revit.
+        details: Anyone designing a building must comply with codes and regulations that specify, for example, minimum distances, heights, and thicknesses. You will develop a system that reads these documents, extracts the values to comply with, and uses them to automatically generate a first 3D model in Revit. You will learn to use LLMs reliably. For each value, the system must state where in the document it was taken from and, when a value is missing, it must say so instead of making it up. Before the model is generated, a technician will check the values. Finally, you will measure how accurate the extracted values are by comparing them with those obtained manually.
