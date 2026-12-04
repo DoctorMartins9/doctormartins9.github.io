@@ -1,0 +1,17 @@
+<div class="course-item">
+  <h4 class="course-title">
+    {% if include.course.url %}
+      <a href="{{ include.course.url | relative_url }}">{{ include.course.title }}</a>
+    {% else %}
+      {{ include.course.title }}
+    {% endif %}
+  </h4>
+  <div class="course-meta">
+    {% if include.course.role %}
+      <span class="course-term">{{ include.course.role }}</span>
+    {% endif %}
+    {% if include.course.program %}
+      <span class="course-instructor">{{ include.course.program }}</span>
+    {% endif %}
+  </div>
+</div>

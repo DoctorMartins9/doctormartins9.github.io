@@ -1,0 +1,53 @@
+# Teaching editions, one item per course and academic year.
+# - current_year: academic year shown under "Current"; everything else goes under "Past"
+# - url: optional internal page with course details
+current_year: "2026/2027"
+
+editions:
+  - academic_year: "2026/2027"
+    title: Programming for Cyber-Physical Systems
+    role: Adjunct professor
+    program: BSc in Computer Engineering for Robotics and Intelligent Systems
+    url: /teachings/data-science-fundamentals.html
+
+  - academic_year: "2026/2027"
+    title: Digital Human Modeling Under Real-World Constraints
+    role: PhD course
+    program: PhD in Intelligent Systems Engineering
+    url: /teachings/digital-human-modeling.html
+
+  - academic_year: "2025/2026"
+    title: Programming for Cyber-Physical Systems
+    role: Adjunct professor
+    program: BSc in Computer Engineering for Robotics and Intelligent Systems
+    url: /teachings/data-science-fundamentals.html
+
+  - academic_year: "2024/2025"
+    title: Programming for Cyber-Physical Systems
+    role: Adjunct professor
+    program: BSc in Computer Engineering for Robotics and Intelligent Systems
+    url: /teachings/data-science-fundamentals.html
+
+  - academic_year: "2023/2024"
+    title: Programming Languages and Programming Tools (with laboratory)
+    role: Teaching assistant
+    program: BSc in Human Centered Medical System Engineering
+    url: /teachings/introduction-to-machine-learning.html
+
+  - academic_year: "2022/2023"
+    title: Programming Languages and Programming Tools (with laboratory)
+    role: Teaching assistant
+    program: BSc in Human Centered Medical System Engineering
+    url: /teachings/introduction-to-machine-learning.html
+
+  - academic_year: "2021/2022"
+    title: Programming I
+    role: Teaching assistant
+    program: BSc in Computer Science
+    url: /teachings/introduction-to-machine-learning.html
+
+  - academic_year: "2021/2022"
+    title: Advanced Computer Architectures
+    role: Teaching assistant
+    program: MSc in Computer Science and Engineering
+    url: /teachings/introduction-to-machine-learning.html

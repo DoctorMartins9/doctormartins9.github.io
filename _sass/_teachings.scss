@@ -6,6 +6,20 @@
   margin-top: 30px;
 }
 
+.teaching-section {
+  margin-top: 50px;
+  font-weight: 600;
+
+  &:first-child {
+    margin-top: 0;
+  }
+}
+
+.courses .year {
+  font-size: 1.25rem;
+  color: var(--global-text-color-light);
+}
+
 .year {
   margin-top: 40px;
   margin-bottom: 20px;
@@ -35,6 +49,7 @@
 .course-title {
   margin-top: 0;
   margin-bottom: 10px;
+  font-size: 1.1rem;
 }
 
 .course-meta {
@@ -45,7 +60,11 @@
 
 .course-term,
 .course-instructor {
-  margin-right: 15px;
+  display: block;
+}
+
+.course-term {
+  font-weight: 600;
 }
 
 .course-description {
