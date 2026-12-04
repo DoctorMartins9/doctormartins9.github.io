@@ -6,6 +6,19 @@
   margin-top: 0.5rem;
 }
 
+// Accent colours: research keeps the site theme colour, start-up projects use teal.
+.accent-research {
+  --proposal-accent: var(--global-theme-color);
+}
+
+.accent-startup {
+  --proposal-accent: #1f6f78;
+}
+
+html[data-theme="dark"] .accent-startup {
+  --proposal-accent: #7cc7cf;
+}
+
 .proposals-intro {
   max-width: 46rem;
   margin-bottom: 2.5rem;
@@ -37,21 +50,21 @@
       color 0.2s ease;
 
     i {
-      color: var(--global-theme-color);
+      color: var(--proposal-accent);
     }
 
     span {
       padding: 0 0.45rem;
       border-radius: 999px;
-      background: var(--global-theme-color);
+      background: var(--proposal-accent);
       color: var(--global-bg-color);
       font-size: 0.75rem;
       font-weight: 600;
     }
 
     &:hover {
-      border-color: var(--global-theme-color);
-      color: var(--global-theme-color);
+      border-color: var(--proposal-accent);
+      color: var(--proposal-accent);
       text-decoration: none;
     }
   }
@@ -87,7 +100,7 @@
   width: 3rem;
   height: 3rem;
   border-radius: 14px;
-  background: var(--global-theme-color);
+  background: var(--proposal-accent);
   color: var(--global-bg-color);
   font-size: 1.25rem;
 }
@@ -105,7 +118,7 @@
   flex-direction: column;
   padding: 1.5rem;
   border: 1px solid var(--global-divider-color);
-  border-top: 4px solid var(--global-theme-color);
+  border-top: 4px solid var(--proposal-accent);
   border-radius: 12px;
   background: var(--global-card-bg-color);
   transition:
@@ -134,8 +147,8 @@
   width: 2.5rem;
   height: 2.5rem;
   border-radius: 50%;
-  background: color-mix(in srgb, var(--global-theme-color) 14%, transparent);
-  color: var(--global-theme-color);
+  background: color-mix(in srgb, var(--proposal-accent) 14%, transparent);
+  color: var(--proposal-accent);
 }
 
 .proposal-card__tags {
@@ -149,8 +162,8 @@
   li {
     padding: 0.15rem 0.6rem;
     border-radius: 999px;
-    background: color-mix(in srgb, var(--global-theme-color) 12%, transparent);
-    color: var(--global-theme-color);
+    background: color-mix(in srgb, var(--proposal-accent) 12%, transparent);
+    color: var(--proposal-accent);
     font-size: 0.72rem;
     font-weight: 600;
     letter-spacing: 0.02em;
@@ -170,7 +183,7 @@
 
   summary {
     cursor: pointer;
-    color: var(--global-theme-color);
+    color: var(--proposal-accent);
     font-size: 0.9rem;
     font-weight: 600;
   }
@@ -185,9 +198,9 @@
   align-self: flex-start;
   margin-top: auto;
   padding: 0.4rem 0.95rem;
-  border: 1px solid var(--global-theme-color);
+  border: 1px solid var(--proposal-accent);
   border-radius: 999px;
-  color: var(--global-theme-color);
+  color: var(--proposal-accent);
   font-size: 0.85rem;
   font-weight: 600;
   transition:
@@ -195,7 +208,7 @@
     color 0.2s ease;
 
   &:hover {
-    background: var(--global-theme-color);
+    background: var(--proposal-accent);
     color: var(--global-bg-color);
     text-decoration: none;
   }

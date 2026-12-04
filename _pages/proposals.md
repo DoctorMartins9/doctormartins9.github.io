@@ -21,13 +21,13 @@ nav_order: 3
     </p>
     <nav class="proposals-jump" aria-label="Project areas">
       {% for section in proposals %}
-        <a href="#{{ section.id }}"><i class="fa-solid fa-{{ section.icon }}"></i> {{ section.title }} <span>{{ section.items.size }}</span></a>
+        <a class="accent-{{ section.accent }}" href="#{{ section.id }}"><i class="fa-solid fa-{{ section.icon }}"></i> {{ section.title }} <span>{{ section.items.size }}</span></a>
       {% endfor %}
     </nav>
   </div>
 
 {% for section in proposals %}
-    <section class="proposals-section" id="{{ section.id }}">
+    <section class="proposals-section accent-{{ section.accent }}" id="{{ section.id }}">
       <header class="proposals-section__header">
         <span class="proposals-section__icon"><i class="fa-solid fa-{{ section.icon }}"></i></span>
         <div>

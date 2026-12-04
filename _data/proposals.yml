@@ -1,5 +1,5 @@
 # Project proposals shown on /proposals/.
-# Each section has items with: title, icon (Font Awesome solid name), tags, summary (card teaser)
+# Each section has an accent (research | startup, sets the card colour) and items with: title, icon (Font Awesome solid name), tags, summary (card teaser)
 # and details (shown when the card is expanded).
 
 sections:
@@ -7,6 +7,7 @@ sections:
     title: Research projects
     description: Methods for estimating human motion and dynamics from different sensing modalities.
     icon: flask
+    accent: research
     items:
       - title: Egocentric human pose estimation with smart glasses
         icon: glasses
@@ -32,10 +33,11 @@ sections:
         summary: Reconstruct a person's pose and motion using small inertial sensors attached to the body, without cameras.
         details: You will learn to process accelerometer and gyroscope data and compare the main methods in the literature, from optimization-based to deep learning models, on public datasets and on lab recordings. You will evaluate accuracy, robustness, and computational cost as the number of sensors and their placement on the body change, to find the best trade-off between precision and ease of use. Finally, you will identify the configurations best suited to real-world applications, such as worker monitoring, rehabilitation, or the control of exoskeletons and robots.
 
-  - id: construction-safety
-    title: Start-up projects · Construction site safety
-    description: Applied projects on hazard detection around construction machinery.
-    icon: helmet-safety
+  - id: startup
+    title: Start-up projects
+    description: Applied projects with start-ups, from hazard detection on construction sites to automation in construction project management.
+    icon: rocket
+    accent: startup
     items:
       - title: Hazard detection with onboard sensors
         icon: triangle-exclamation
@@ -49,11 +51,6 @@ sections:
         summary: Build a virtual construction site to generate annotated synthetic data and stress-test an existing collision prediction system.
         details: You will build a virtual construction site in NVIDIA Isaac Sim, with moving workers and machinery, and set up cameras and sensors. You will reproduce critical conditions such as dust, poor lighting, bad weather, and obstacles, as well as near-miss situations that are hard to observe in reality. You will generate pre-annotated synthetic datasets and use them to stress-test the existing collision prediction system. Finally, you will compare the simulation with real data to make the system more reliable on site.
 
-  - id: digital-construction
-    title: Start-up projects · Digital construction
-    description: Applied projects that bring LLMs and automation into construction project management.
-    icon: building
-    items:
       - title: Automatic generation of the work breakdown structure of a construction project
         icon: sitemap
         tags: [LLMs, Document analysis, WBS]
