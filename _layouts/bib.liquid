@@ -1,5 +1,8 @@
 ---
 ---
+{% if page.layout == 'about' and entry.selected == 'true' %}
+  {% assign clip = site.data.publication_clips[entry.key] %}
+{% endif %}
 <div class="row">
   {% if site.enable_publication_thumbnails %}
     <div class="col col-sm-2 abbr">
@@ -249,7 +252,30 @@
       {% if entry.website %}
         <a href="{{ entry.website }}" class="btn btn-sm z-depth-0" role="button">Website</a>
       {% endif %}
+      {% if clip.url %}
+        <a href="{{ clip.url | escape }}" class="btn btn-sm z-depth-0">{{ clip.label }}</a>
+      {% endif %}
     </div>
+    {% if clip.file %}
+      {% assign clip_path = clip.file | prepend: '/assets/video/publications/' %}
+      {% assign clip_video = clip_path | append: '.mp4' %}
+      {% assign clip_poster = clip_path | append: '.webp' | relative_url %}
+      {% assign clip_title = entry.title | strip_html | prepend: 'Video demo: ' %}
+      {%
+        include video.liquid
+        path=clip_video
+        poster=clip_poster
+        class="publication-clip"
+        title=clip_title
+        caption=clip.description
+        width=800
+        height=450
+        preload="none"
+        playsinline=true
+        controls=true
+        loop=true
+      %}
+    {% endif %}
     {% if site.enable_publication_badges %}
       {% assign entry_has_altmetric_badge = false %}
       {% if entry.altmetric and entry.altmetric != 'false' %}

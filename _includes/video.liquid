@@ -30,7 +30,8 @@
         height="{{ include.max-height }}"
       {% endif %}
       {% if include.title %}
-        title="{{ include.title }}"
+        title="{{ include.title | escape }}"
+        aria-label="{{ include.title | escape }}"
       {% endif %}
       {% if include.alt %}
         alt="{{ include.alt }}"
@@ -41,6 +42,12 @@
       {% if include.controls %}
         controls
       {% endif %}
+      {% if include.playsinline %}
+        playsinline
+      {% endif %}
+      {% if include.preload %}
+        preload="{{ include.preload }}"
+      {% endif %}
       {% if include.loop %}
         loop
       {% endif %}
@@ -50,7 +57,7 @@
       {% if include.poster %}
         poster="{{ include.poster }}"
       {% endif %}
-    />
+    ></video>
 
   {% else %}
     <iframe
