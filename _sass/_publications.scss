@@ -72,16 +72,9 @@
         display: block;
         width: min(100%, 30rem);
         height: auto;
-        margin-top: 1rem;
+        margin: 1rem auto 0;
         border: 1px solid var(--global-divider-color);
         border-radius: 0.25rem;
-      }
-
-      .publication-clip + .caption {
-        max-width: 30rem;
-        margin: 0.4rem 0 0;
-        color: var(--global-text-color-light);
-        text-align: left;
       }
 
       .abbr {

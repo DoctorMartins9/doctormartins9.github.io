@@ -1,7 +1,6 @@
 # Local clips have a matching MP4 and WebP in assets/video/publications/.
 martini2025cometh:
   file: cometh
-  description: Four camera views and a side-by-side comparison of the tracks reconstructed by SoA Aggregator and COMETH.
 Martini2024_flk:
   url: https://www.youtube.com/watch?v=T0_l6Qvvhsg
   label: Watch demo
