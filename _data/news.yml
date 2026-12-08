@@ -6,6 +6,11 @@
 # - title: optional; used for link-style news items
 # - url: optional; internal (/path) or external (https://...)
 
+- date: 2026-10-12 09:00:00+02:00
+  inline: true
+  content: 'Our paper "On the deployment of Egocentric Pose Estimation Algorithms at the Edge" was presented at VLSI-SoC 2026 in Limassol, Cyprus'
+  url: https://doi.org/10.1109/VLSI-SoC70418.2026.11740564
+
 - date: 2026-09-24 09:00:00+02:00
   inline: true
   content: 'Published our paper about "Upper-Limb Pose Estimation from Sparse Body-Worn Visual-Inertial Sensors"'
