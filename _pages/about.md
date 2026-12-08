@@ -27,8 +27,10 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I study how to measure human movement from cameras and body-worn sensors, especially when recordings are noisy, incomplete, or taken outside a motion-capture lab.
+Postdoctoral researcher at the University of Verona, working on human motion estimation for health and industry.
 
-My work includes tracking arm movement with a few wearable sensors, analyzing gait from video, and predicting collisions in shared human–robot workspaces. I combine biomechanical models with machine learning and test whether the resulting methods can run in real time on embedded hardware.
+- 3D human pose estimation from multi-view cameras, egocentric devices, and wearable sensors
+- Real-time filtering and deployment on edge hardware
+- Gait analysis and safe human-robot interaction
 
-I was previously a visiting scholar at the University of Pennsylvania.
+Previously a visiting scholar at the University of Pennsylvania.
