@@ -19,11 +19,32 @@ strong {
   color: var(--global-text-color);
 }
 
-body,
+// Reading text is set in Newsreader; interface text (navigation, labels,
+// dates, buttons, tags) uses IBM Plex Sans through the .ui-font helpers below.
+body {
+  font-family: v.$font-serif;
+  font-size: 1.125rem;
+}
+
 button,
 input,
-textarea {
-  font-family: "Manrope", sans-serif;
+textarea,
+select,
+label,
+summary,
+time,
+.btn,
+.badge,
+abbr,
+th,
+footer,
+.post-description,
+.proposals-jump,
+.proposal-card__tags,
+.proposal-card__cta,
+.course-meta,
+.year {
+  font-family: v.$font-sans;
 }
 
 h1,
@@ -31,16 +52,15 @@ h2,
 h3,
 h4,
 h5,
-h6,
-.navbar-brand {
-  font-family: "Fraunces", Georgia, serif;
-  letter-spacing: -0.025em;
+h6 {
+  font-family: v.$font-serif;
+  letter-spacing: -0.01em;
 }
 
 p,
 li {
-  font-size: 1rem;
-  line-height: 1.7;
+  font-size: 1.125rem;
+  line-height: 1.6;
 }
 
 code,
@@ -49,8 +69,8 @@ pre {
 }
 
 h1 {
-  font-size: clamp(2.25rem, 5vw, 3.5rem);
-  line-height: 1.06;
+  font-size: clamp(2rem, 4vw, 2.75rem);
+  line-height: 1.1;
   font-weight: 600;
 }
 
@@ -82,7 +102,7 @@ table.table a {
   text-underline-offset: 0.18em;
 
   &:hover {
-    color: var(--global-theme-color);
+    color: var(--global-hover-color);
     text-decoration: underline;
   }
 

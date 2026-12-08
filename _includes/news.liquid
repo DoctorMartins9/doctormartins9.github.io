@@ -8,7 +8,7 @@
         style="max-height: 60vw"
       {% endif %}
     >
-      <table class="table table-sm table-borderless">
+      <ul class="news-list">
         {% assign news = news_entries | sort: 'date' | reverse %}
         {% if include.limit and page.announcements.limit %}
           {% assign news_limit = page.announcements.limit %}
@@ -16,9 +16,9 @@
           {% assign news_limit = news_size %}
         {% endif %}
         {% for item in news limit: news_limit %}
-          <tr>
-            <th scope="row">{{ item.date | date: '%b %d, %Y' }}</th>
-            <td>
+          <li>
+            <time datetime="{{ item.date | date: '%Y-%m-%d' }}">{{ item.date | date: '%B %-d, %Y' }}</time>
+            <div>
               {% if item.inline == false and item.title and item.url %}
                 {% assign item_url = item.url | to_s %}
                 {% if item_url contains '://' %}
@@ -40,10 +40,10 @@
                   {{ rendered_content }}
                 {% endif %}
               {% endif %}
-            </td>
-          </tr>
+            </div>
+          </li>
         {% endfor %}
-      </table>
+      </ul>
     </div>
   {% else %}
     <p>No news so far...</p>

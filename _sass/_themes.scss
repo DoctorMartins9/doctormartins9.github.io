@@ -6,20 +6,20 @@
 
 :root {
   color-scheme: light;
-  --global-bg-color: #fcfaf6;
+  --global-bg-color: #ffffff;
   --global-code-bg-color: #{v.$code-bg-color-light};
-  --global-text-color: #252520;
-  --global-text-color-light: #575951;
-  --global-theme-color: #833a36;
-  --global-hover-color: #662b28;
+  --global-text-color: #1b1d21;
+  --global-text-color-light: #4f545c;
+  --global-theme-color: #1f4e79;
+  --global-hover-color: #143552;
   --global-hover-text-color: #{v.$white-color};
-  --global-footer-bg-color: #282724;
-  --global-footer-text-color: #ece9e1;
+  --global-footer-bg-color: #1b1d21;
+  --global-footer-text-color: #e3e5e8;
   --global-footer-link-color: #{v.$white-color};
   --global-distill-app-color: #728093;
-  --global-divider-color: #dcd7ce;
-  --global-card-bg-color: #fffdf9;
-  --global-highlight-color: #833a36;
+  --global-divider-color: #e3e5e8;
+  --global-card-bg-color: #f3f6f9;
+  --global-highlight-color: #1f4e79;
   --global-back-to-top-bg-color: rgba(
     #{color.channel(v.$black-color, "red", v.$space: rgb)},
     #{color.channel(v.$black-color, "green", v.$space: rgb)},
@@ -76,20 +76,20 @@
 
 html[data-theme="dark"] {
   color-scheme: dark;
-  --global-bg-color: #1d1e1b;
+  --global-bg-color: #15181c;
   --global-code-bg-color: #{v.$code-bg-color-dark};
-  --global-text-color: #eeebe3;
-  --global-text-color-light: #b6b3a9;
-  --global-theme-color: #eca49a;
-  --global-hover-color: #ffc2b9;
-  --global-hover-text-color: #241b18;
-  --global-footer-bg-color: #171815;
-  --global-footer-text-color: #dedad0;
+  --global-text-color: #e6e8eb;
+  --global-text-color-light: #a7aeb8;
+  --global-theme-color: #8db8e6;
+  --global-hover-color: #b7d3f1;
+  --global-hover-text-color: #10151b;
+  --global-footer-bg-color: #101316;
+  --global-footer-text-color: #d5d9de;
   --global-footer-link-color: #{v.$white-color};
   --global-distill-app-color: #8d9aa8;
-  --global-divider-color: #454640;
-  --global-card-bg-color: #242520;
-  --global-highlight-color: #eca49a;
+  --global-divider-color: #30363e;
+  --global-card-bg-color: #1d2228;
+  --global-highlight-color: #8db8e6;
   --global-back-to-top-bg-color: rgba(
     #{color.channel(v.$white-color, "red", v.$space: rgb)},
     #{color.channel(v.$white-color, "green", v.$space: rgb)},

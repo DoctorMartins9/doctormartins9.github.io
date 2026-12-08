@@ -6,17 +6,17 @@
   margin-top: 0.5rem;
 }
 
-// Accent colours: research keeps the site theme colour, start-up projects use teal.
+// Accent colours: research keeps the site theme colour, start-up projects use a burnt orange.
 .accent-research {
   --proposal-accent: var(--global-theme-color);
 }
 
 .accent-startup {
-  --proposal-accent: #1f6f78;
+  --proposal-accent: #9a4a14;
 }
 
 html[data-theme="dark"] .accent-startup {
-  --proposal-accent: #7cc7cf;
+  --proposal-accent: #f0a46b;
 }
 
 .proposals-intro {

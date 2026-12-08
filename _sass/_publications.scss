@@ -92,7 +92,8 @@
           margin-bottom: 0.5rem;
           font-size: 0.75rem;
           border: 1px solid var(--global-divider-color);
-          color: var(--global-text-color-light);
+          // mdb.min.css forces white badge text; keep venue labels readable.
+          color: var(--global-text-color-light) !important;
           box-shadow: none;
 
           a {

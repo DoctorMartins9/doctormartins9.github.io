@@ -2,83 +2,50 @@
 layout: default
 ---
 <div class="post">
-  <article>
-    <div class="about-intro{% if page.profile %} about-intro--with-profile{% endif %}">
-      <header class="about-intro__text">
-        <h1 class="post-title">
-          {% if site.title == 'blank' %}
-            {{ site.first_name }}
-            {{ site.middle_name }}
-            {{ site.last_name }}
-          {% else %}
-            {{ site.title }}
-          {% endif %}
-        </h1>
-        {% if page.subtitle %}
-          <p class="about-intro__subtitle">{{ page.subtitle }}</p>
-        {% endif %}
-
-        {{ content }}
-
-        <div class="about-links">
-          {% if site.data.socials.email %}
-            <a href="mailto:{{ site.data.socials.email }}">Email</a>
-          {% endif %}
-          {% if site.data.socials.cv_pdf %}
-            <a href="{{ site.data.socials.cv_pdf | relative_url }}">CV (PDF)</a>
-          {% endif %}
-        </div>
-      </header>
-
-      {% if page.profile %}
-        <aside class="about-profile{% if page.profile.align == 'left' %} about-profile--left{% endif %}">
-          {% if page.profile.image %}
-            {% assign profile_image_path = page.profile.image | prepend: 'assets/img/' %}
-            {% assign profile_name = site.first_name | append: ' ' | append: site.last_name %}
-            {% if page.profile.image_circular %}
-              {% assign profile_image_class = 'about-profile__image rounded-circle' %}
-            {% else %}
-              {% assign profile_image_class = 'about-profile__image' %}
-            {% endif %}
-            {%
-              include figure.liquid
-              loading="eager"
-              path=profile_image_path
-              class=profile_image_class
-              sizes="(min-width: 768px) 224px, 112px"
-              alt=profile_name
-              cache_bust=true
-            %}
-          {% endif %}
-          {% if page.profile.more_info %}
-            <div class="about-profile__meta">{{ page.profile.more_info }}</div>
-          {% endif %}
-        </aside>
+  <article class="about">
+    <section class="about-intro">
+      {{ content }}
+      {% if site.data.proposals.sections %}
+        <p class="about-cta">
+          <a href="{{ '/proposals/' | relative_url }}">Students looking for a thesis or internship: see the open projects.</a>
+        </p>
       {% endif %}
-    </div>
+    </section>
 
     {% if page.announcements and page.announcements.enabled %}
       <section class="about-section">
-        <h2><a href="{{ '/news/' | relative_url }}">News</a></h2>
+        <h2 class="about-section__label">News</h2>
         {% include news.liquid limit=true %}
+        <a class="about-section__more" href="{{ '/news/' | relative_url }}">Older news →</a>
       </section>
     {% endif %}
 
     {% if page.selected_papers %}
       <section class="about-section">
-        <h2><a href="{{ '/publications/' | relative_url }}">Selected publications</a></h2>
+        <h2 class="about-section__label">Selected publications</h2>
         {% include selected_papers.liquid %}
+        <a class="about-section__more" href="{{ '/publications/' | relative_url }}">Full list →</a>
       </section>
     {% endif %}
 
-    {% if page.social %}
-      <section class="about-section">
-        <h2>Contact</h2>
-        <div class="social">
-          <div class="contact-icons">{% social_links %}</div>
-          <div class="contact-note">{{ site.contact_note }}</div>
-        </div>
-      </section>
+    {% assign teaching = site.data.teaching %}
+    {% if teaching.current_year %}
+      {% assign current_editions = teaching.editions | where: 'academic_year', teaching.current_year %}
+      {% if current_editions.size > 0 %}
+        <section class="about-teaching">
+          <div>
+            <h2>Teaching this year · {{ teaching.current_year }}</h2>
+            <p>
+              {% for edition in current_editions %}
+                {{- edition.title -}}
+                {%- if edition.role contains 'PhD' %} (PhD){% endif -%}
+                {%- unless forloop.last %} · {% endunless -%}
+              {% endfor %}
+            </p>
+          </div>
+          <a href="{{ '/teaching/' | relative_url }}">Teaching →</a>
+        </section>
+      {% endif %}
     {% endif %}
 
     {% if site.newsletter and site.newsletter.enabled and site.footer_fixed %}

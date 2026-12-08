@@ -1,0 +1,117 @@
+{% comment %}
+  Profile column shown on every page: photo, name, role, navigation, address and links.
+  Role, photo and address come from the About page front matter (_pages/about.md).
+{% endcomment %}
+{% for p in site.pages %}
+  {% if p.permalink == '/' %}
+    {% assign about_page = p %}
+  {% endif %}
+{% endfor %}
+{% assign full_name = site.first_name | append: ' ' | append: site.last_name %}
+{% assign is_home = false %}
+{% if page.permalink == '/' %}
+  {% assign is_home = true %}
+{% endif %}
+
+<aside class="site-sidebar" aria-label="Profile and navigation">
+  <div class="site-sidebar__identity">
+    {% if about_page.profile.image %}
+      <a class="site-sidebar__photo" href="{{ '/' | relative_url }}" tabindex="-1" aria-hidden="true">
+        {% assign profile_image_path = about_page.profile.image | prepend: 'assets/img/' %}
+        {%
+          include figure.liquid
+          loading="eager"
+          path=profile_image_path
+          class="site-sidebar__image"
+          sizes="160px"
+          alt=full_name
+          cache_bust=true
+        %}
+      </a>
+    {% endif %}
+    <div>
+      {% if is_home %}
+        <h1 class="site-sidebar__name">{{ full_name }}</h1>
+      {% else %}
+        <p class="site-sidebar__name">
+          <a href="{{ '/' | relative_url }}">{{ full_name }}</a>
+        </p>
+      {% endif %}
+      {% if about_page.subtitle %}
+        {% assign role_parts = about_page.subtitle | split: ', ' %}
+        <p class="site-sidebar__role">
+          {% for part in role_parts %}
+            {{- part -}}
+            {% unless forloop.last %}<br>{% endunless %}
+          {% endfor %}
+        </p>
+      {% endif %}
+    </div>
+  </div>
+
+  <nav class="site-sidebar__nav" aria-label="Main">
+    <ul>
+      <li>
+        <a
+          href="{{ '/' | relative_url }}"
+          {% if is_home %}
+            aria-current="page"
+          {% endif %}
+        >
+          {{- about_page.title -}}
+        </a>
+      </li>
+      {% assign sorted_pages = site.pages | sort: 'nav_order' %}
+      {% for p in sorted_pages %}
+        {% if p.nav and p.autogen == null %}
+          {% assign is_current = false %}
+          {% if page.url contains p.url %}
+            {% assign is_current = true %}
+          {% endif %}
+          <li>
+            <a
+              href="{{ p.url | relative_url }}"
+              {% if is_current %}
+                aria-current="page"
+              {% endif %}
+            >
+              {{- p.title -}}
+            </a>
+          </li>
+        {% endif %}
+      {% endfor %}
+      {% if site.data.socials.cv_pdf %}
+        <li><a href="{{ site.data.socials.cv_pdf | relative_url }}">CV (PDF)</a></li>
+      {% endif %}
+    </ul>
+  </nav>
+
+  {% if about_page.profile.more_info %}
+    <div class="site-sidebar__address">{{ about_page.profile.more_info }}</div>
+  {% endif %}
+
+  <div class="site-sidebar__links">
+    {% if site.data.socials.email %}
+      <a href="mailto:{{ site.data.socials.email }}">Email</a>
+    {% endif %}
+    {% if site.data.socials.scholar_userid %}
+      <a href="https://scholar.google.com/citations?user={{ site.data.socials.scholar_userid }}">Scholar</a>
+    {% endif %}
+    {% if site.data.socials.orcid_id %}
+      <a href="https://orcid.org/{{ site.data.socials.orcid_id }}">ORCID</a>
+    {% endif %}
+    {% if site.data.socials.github_username %}
+      <a href="https://github.com/{{ site.data.socials.github_username }}">GitHub</a>
+    {% endif %}
+    {% if site.data.socials.linkedin_username %}
+      <a href="https://www.linkedin.com/in/{{ site.data.socials.linkedin_username }}">LinkedIn</a>
+    {% endif %}
+    {% if site.enable_darkmode %}
+      <button id="light-toggle" type="button" title="Change theme" aria-label="Change colour theme">
+        <i class="fa-half-sun-moon" id="light-toggle-system"></i>
+        <i class="fa-solid fa-moon" id="light-toggle-dark"></i>
+        <i class="fa-solid fa-sun" id="light-toggle-light"></i>
+      </button>
+    {% endif %}
+  </div>
+</aside>
